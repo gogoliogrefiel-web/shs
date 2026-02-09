@@ -1,0 +1,6 @@
+
+{
+  "name": "Sacred Heart School of Tacloban City",
+  "description": "A modern, professional school website for Sacred Heart School of Tacloban City, featuring enrollment management, academic programs, document requests, and an administrative dashboard.",
+  "requestFramePermissions": ["geolocation"]
+}
